@@ -1,6 +1,6 @@
 Welcome to the Nekomoekissaten-Subs wiki!
 
-# 制作守则
+# Rule
 
 *不要坑片。不要坑片。不要坑片。*
 
@@ -9,7 +9,7 @@ Welcome to the Nekomoekissaten-Subs wiki!
 - [翻译篇](https://github.com/Nekomoekissaten-SUB/Nekomoekissaten-Subs/wiki/translation)
 - [时轴篇](https://github.com/Nekomoekissaten-SUB/Nekomoekissaten-Subs/wiki/Recommendations-to-follow-for-ASS-production)
 
-# 字幕渲染
+# Render
 
 - [推荐环境配置](https://github.com/Nekomoekissaten-SUB/Nekomoekissaten-Subs/wiki/ass_filter)
 - [libass 与 VSFilter渲染不一致的情况和推荐处理](https://github.com/Nekomoekissaten-SUB/Nekomoekissaten-Subs/wiki/ass_render_difference)
