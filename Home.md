@@ -6,10 +6,10 @@ Welcome to the Nekomoekissaten-Subs wiki!
 
 *要装字体。要装字体。要装字体。*
 
-- [翻译稿](https://github.com/Nekomoekissaten-SUB/Nekomoekissaten-Subs/wiki/translation)
-- [时轴稿](https://github.com/Nekomoekissaten-SUB/Nekomoekissaten-Subs/wiki/timeline)
+- [翻译篇](https://github.com/Nekomoekissaten-SUB/Nekomoekissaten-Subs/wiki/translation)
+- [时轴篇](https://github.com/Nekomoekissaten-SUB/Nekomoekissaten-Subs/wiki/Recommendations-to-follow-for-ASS-production)
 
 # 字幕渲染
 
-- [推荐环境配置](https://github.com/Nekomoekissaten-SUB/Nekomoekissaten-Subs/wiki/subtitle_filter)
-- [libass 与 VSFilter渲染不一致的情况和推荐处理](https://github.com/Nekomoekissaten-SUB/Nekomoekissaten-Subs/wiki/subtitle_filter_diff)
+- [推荐环境配置](https://github.com/Nekomoekissaten-SUB/Nekomoekissaten-Subs/wiki/ass_filter)
+- [libass 与 VSFilter渲染不一致的情况和推荐处理](https://github.com/Nekomoekissaten-SUB/Nekomoekissaten-Subs/wiki/ass_render_difference)

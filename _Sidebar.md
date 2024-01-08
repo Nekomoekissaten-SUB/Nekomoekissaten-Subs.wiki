@@ -2,8 +2,8 @@
 
 ## 制作守则
 
-- [翻译稿](translation)
-- [ASS 稿](Recommendations-to-follow-for-ASS-production)
+- [翻译篇](translation)
+- [时轴篇](Recommendations-to-follow-for-ASS-production)
 
 ## 字幕渲染
 
