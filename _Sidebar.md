@@ -7,5 +7,5 @@
 
 ## 字幕渲染
 
-- [推荐环境配置](subtitle_filter)
-- [libass 与 VSFilter渲染不一致的情况和推荐处理](subtitle_filter_diff)
+- [推荐环境配置](ass_filter)
+- [libass 与 VSFilter渲染不一致的情况和推荐处理](ass_render_difference)
