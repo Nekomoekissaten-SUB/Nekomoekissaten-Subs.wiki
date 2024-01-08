@@ -3,7 +3,7 @@
 ## 制作守则
 
 - [翻译稿](translation)
-- [时轴稿](Recommendations_to_follow_for_ASS_production)
+- [时轴稿](Recommendations-to-follow-for-ASS-production)
 
 ## 字幕渲染
 
