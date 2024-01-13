@@ -9,3 +9,7 @@
 
 - [推荐环境配置](ass_filter)
 - [libass 与 VSFilter渲染不一致的情况和推荐处理](ass_render_difference)
+
+## 字幕教程
+
+- [使用 Blender 在 Aegisub 中进行运动追踪](Aegisub-motion-tracking-using-Blender)
