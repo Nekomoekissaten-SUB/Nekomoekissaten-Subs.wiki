@@ -8,7 +8,7 @@
 ## 字幕渲染
 
 - [推荐环境配置](ass_filter)
-- [libass 与 VSFilter渲染不一致的情况和推荐处理](ass_render_difference)
+- [libass 与 VSFilter 渲染不一致的情况和推荐处理](ass_render_difference)
 
 ## 字幕教程
 
