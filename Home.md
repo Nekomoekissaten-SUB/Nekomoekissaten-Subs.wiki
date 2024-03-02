@@ -12,7 +12,7 @@ Welcome to the Nekomoekissaten-Subs wiki!
 # Render
 
 - [推荐环境配置](https://github.com/Nekomoekissaten-SUB/Nekomoekissaten-Subs/wiki/ass_filter)
-- [libass 与 VSFilter渲染不一致的情况和推荐处理](https://github.com/Nekomoekissaten-SUB/Nekomoekissaten-Subs/wiki/ass_render_difference)
+- [libass 与 VSFilter 渲染不一致的情况和推荐处理](https://github.com/Nekomoekissaten-SUB/Nekomoekissaten-Subs/wiki/ass_render_difference)
 
 # Doc
 
