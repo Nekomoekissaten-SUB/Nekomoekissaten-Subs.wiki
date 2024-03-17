@@ -21,7 +21,7 @@ Aegisub-Motion 和 AAE Export 的安装和基本使用参照各项目 wiki 不�
 
 2. 为了正确的索引视频，需要先勾选右上角的 `Proxy/Timecode`，`Timecode Index` 选择 `Record Run`，然后点击 `Build Proxy / Timecode`，这样 blender 会建立一个源视频 25& 长宽的视频用于帧索引，这个过程的时间长短取决于机器配置，在底部会有一个 `Build Proxies` 的进度条。在构建结束后，源视频目录下会建立一个 `BL_proxy/源视频名` 的文件夹，其中包含的就是 timecode 文件和 proxy 视频
 
-    - *虽然在建立索引后帧顺序正确，因为 blender 视频起始帧是 1 所以整体帧号会向后偏移 1 帧，在用 Aegisub 中视频的帧号定位视频时需要加 1*
+    - *虽然在建立索引后帧顺序正确，因为 blender 视频起始帧号是 1 所以整体帧号会向后偏移 1 帧，在用 Aegisub 中视频的帧号定位视频时需要加 1*
 
 ![](https://nekomoe.pages.dev/images/docs/Aegisub-motion-tracking-using-Blender/04.png)
 ![](https://nekomoe.pages.dev/images/docs/Aegisub-motion-tracking-using-Blender/05.png)
