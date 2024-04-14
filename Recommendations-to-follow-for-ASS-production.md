@@ -8,8 +8,9 @@
 
 - `ScaledBorderAndShadow` 保持为 `yes`
 
-- `YCbCr Matrix` 使用与视频相同的 YCbCr（YUV）色彩空间
-    - 现代 SDR 日本动画通常为 TV.709（tv-range BT.709），HDR 另议
+- `YCbCr Matrix` 使用与视频相同的 YCbCr（YUV）色彩空间，或者 `None`
+    - 现代 SDR 日本动画通常为 TV.709（tv-range BT.709），HDR 使用 `None`
+    - HDR 相关讨论可以以 https://github.com/libass/libass/pull/746 为基础去查看
 
 - `Title` 值为不带后缀名的文件名
     
